@@ -14,7 +14,7 @@
       }
     },
     "address": "file:///product/fdroid/repo",
-    "timestamp": 1793073684000,
+    "timestamp": 1793678481000,
     "categories": {
       "AlwaysInstall": {
         "name": {
@@ -1239,7 +1239,7 @@
     },
     "org.openobservatory.ooniprobe": {
       "metadata": {
-        "added": 1790308877000,
+        "added": 1793678478000,
         "categories": [
           "Internet",
           "Security",
@@ -1247,7 +1247,7 @@
         ],
         "changelog": "https://github.com/ooni/probe-android/releases",
         "issueTracker": "https://github.com/ooni/probe-android/issues",
-        "lastUpdated": 1790308877000,
+        "lastUpdated": 1793678478000,
         "license": "BSD-2-Clause",
         "sourceCode": "https://github.com/ooni/probe-android",
         "translation": "https://www.transifex.com/otf/ooniprobe/",
@@ -1290,19 +1290,19 @@
         "preferredSigner": "ceb39f9f7950a5fe84dc917ad3433d146355c861f7f3294ce82d55fb8cb0c0e6"
       },
       "versions": {
-        "5bc6626fa11d3dbea2127094a90361ffa14100b9f620b7ef9cf66c0faf2c2d57": {
-          "added": 1790308877000,
+        "d20e109ad7c7d1bde83d99ce922722aed4dc6764cba2dbaea5b8918059cbb2e5": {
+          "added": 1793678478000,
           "file": {
             "name": "/OONIProbe.apk",
-            "sha256": "5bc6626fa11d3dbea2127094a90361ffa14100b9f620b7ef9cf66c0faf2c2d57",
-            "size": 81414393
+            "sha256": "d20e109ad7c7d1bde83d99ce922722aed4dc6764cba2dbaea5b8918059cbb2e5",
+            "size": 69835548
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "6.2.1",
-            "versionCode": 372,
+            "versionName": "6.3.0",
+            "versionCode": 382,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 37
@@ -1350,13 +1350,13 @@
     },
     "org.thoughtcrime.securesms": {
       "metadata": {
-        "added": 1792728082000,
+        "added": 1793246491000,
         "categories": [
           "Internet",
           "Default"
         ],
         "issueTracker": "https://support.signal.org/",
-        "lastUpdated": 1792728082000,
+        "lastUpdated": 1793246491000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/signalapp/Signal-Android",
         "webSite": "https://www.signal.org",
@@ -1379,12 +1379,12 @@
         "preferredSigner": "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26"
       },
       "versions": {
-        "c3c1ee88d5b1ff7123acfd4b21a4e11fa0ac3ebef1867c182027766664c07e10": {
-          "added": 1792728082000,
+        "5e2efd0bb9f937e2cd3c7c912e8069ba7fa8aac220a64b180b10f0982157b512": {
+          "added": 1793246491000,
           "file": {
             "name": "/Signal.apk",
-            "sha256": "c3c1ee88d5b1ff7123acfd4b21a4e11fa0ac3ebef1867c182027766664c07e10",
-            "size": 114957102
+            "sha256": "5e2efd0bb9f937e2cd3c7c912e8069ba7fa8aac220a64b180b10f0982157b512",
+            "size": 115038476
           },
           "manifest": {
             "nativecode": [
@@ -1393,8 +1393,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "8.32.3",
-            "versionCode": 176902,
+            "versionName": "8.33.2",
+            "versionCode": 177201,
             "usesSdk": {
               "minSdkVersion": 23,
               "targetSdkVersion": 36
@@ -1645,14 +1645,14 @@
     },
     "org.torproject.torbrowser": {
       "metadata": {
-        "added": 1792641698000,
+        "added": 1793332889000,
         "categories": [
           "Security",
           "Internet",
           "Default"
         ],
         "issueTracker": "https://gitlab.torproject.org/tpo/applications/tor-browser/issues",
-        "lastUpdated": 1792641698000,
+        "lastUpdated": 1793332889000,
         "license": "MPL-2.0",
         "sourceCode": "https://gitweb.torproject.org/tor-browser.git",
         "authorEmail": "playstore@torproject.org",
@@ -1682,22 +1682,22 @@
         "preferredSigner": "20061f045e737c67375c17794cfedb436a03cec6bacb7cb9f96642205ca2cec8"
       },
       "versions": {
-        "76cab5bed1def6289eacc6a6acad62156d5aae74669e69af5eb63ae76692b306": {
-          "added": 1792641698000,
+        "2e24d41a54161ee3791477ba021de847844f224231055b2651f93930a0a7573f": {
+          "added": 1793332889000,
           "file": {
             "name": "/TorBrowser.apk",
-            "sha256": "76cab5bed1def6289eacc6a6acad62156d5aae74669e69af5eb63ae76692b306",
-            "size": 111118059
+            "sha256": "2e24d41a54161ee3791477ba021de847844f224231055b2651f93930a0a7573f",
+            "size": 115591599
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "15.0.26 (140.17.0esr)",
-            "versionCode": 2016191530,
+            "versionName": "16.0 (153.6.0esr)",
+            "versionCode": 2016192618,
             "usesSdk": {
-              "minSdkVersion": 21,
-              "targetSdkVersion": 35
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
             },
             "signer": {
               "sha256": [
@@ -1749,6 +1749,9 @@
               },
               {
                 "name": "com.adjust.preinstall.READ_PERMISSION"
+              },
+              {
+                "name": "org.torproject.torbrowser.permission.PROFILER_INTERNAL"
               },
               {
                 "name": "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
