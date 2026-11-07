@@ -14,7 +14,7 @@
       }
     },
     "address": "file:///product/fdroid/repo",
-    "timestamp": 1793678481000,
+    "timestamp": 1794024073000,
     "categories": {
       "AlwaysInstall": {
         "name": {
@@ -1015,14 +1015,14 @@
     },
     "org.fdroid.basic": {
       "metadata": {
-        "added": 1791864084000,
+        "added": 1794024071000,
         "categories": [
           "System",
           "AlwaysInstall"
         ],
         "changelog": "https://gitlab.com/fdroid/fdroidclient/-/blob/HEAD/CHANGELOG.md",
         "issueTracker": "https://gitlab.com/fdroid/fdroidclient/issues",
-        "lastUpdated": 1791864084000,
+        "lastUpdated": 1794024071000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://gitlab.com/fdroid/fdroidclient",
         "translation": "https://hosted.weblate.org/projects/f-droid/f-droid",
@@ -1067,12 +1067,12 @@
         "preferredSigner": "ef7f822b7653e2011cb8c5a7fc99e8d2ade1717e539ca56d6456295e3bc07312"
       },
       "versions": {
-        "bbc4a34a7f65b200f9e40c4c74af4745de5cdbff45752ac0172916deb9f3c97d": {
-          "added": 1791864084000,
+        "59c65a93d5ac09256e7cbfbe268676367ad7c5d65acc9255ac1c53f7bdb0ce2d": {
+          "added": 1794024071000,
           "file": {
             "name": "/F-DroidBasic.apk",
-            "sha256": "bbc4a34a7f65b200f9e40c4c74af4745de5cdbff45752ac0172916deb9f3c97d",
-            "size": 8753583
+            "sha256": "59c65a93d5ac09256e7cbfbe268676367ad7c5d65acc9255ac1c53f7bdb0ce2d",
+            "size": 8954287
           },
           "manifest": {
             "nativecode": [
@@ -1081,8 +1081,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "2.0.2",
-            "versionCode": 2000052,
+            "versionName": "2.0.3",
+            "versionCode": 2000053,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 37
@@ -1350,13 +1350,13 @@
     },
     "org.thoughtcrime.securesms": {
       "metadata": {
-        "added": 1793246491000,
+        "added": 1793851309000,
         "categories": [
           "Internet",
           "Default"
         ],
         "issueTracker": "https://support.signal.org/",
-        "lastUpdated": 1793246491000,
+        "lastUpdated": 1793851309000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/signalapp/Signal-Android",
         "webSite": "https://www.signal.org",
@@ -1379,12 +1379,12 @@
         "preferredSigner": "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26"
       },
       "versions": {
-        "5e2efd0bb9f937e2cd3c7c912e8069ba7fa8aac220a64b180b10f0982157b512": {
-          "added": 1793246491000,
+        "ca516bdc9cda4a9eef95ad772c2f73311922ff791b58c90a76d68033f20bfef6": {
+          "added": 1793851309000,
           "file": {
             "name": "/Signal.apk",
-            "sha256": "5e2efd0bb9f937e2cd3c7c912e8069ba7fa8aac220a64b180b10f0982157b512",
-            "size": 115038476
+            "sha256": "ca516bdc9cda4a9eef95ad772c2f73311922ff791b58c90a76d68033f20bfef6",
+            "size": 115258247
           },
           "manifest": {
             "nativecode": [
@@ -1393,8 +1393,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "8.33.2",
-            "versionCode": 177201,
+            "versionName": "8.34.2",
+            "versionCode": 177501,
             "usesSdk": {
               "minSdkVersion": 23,
               "targetSdkVersion": 36
