@@ -14,7 +14,7 @@
       }
     },
     "address": "file:///product/fdroid/repo",
-    "timestamp": 1794024073000,
+    "timestamp": 1795752080000,
     "categories": {
       "AlwaysInstall": {
         "name": {
@@ -66,14 +66,14 @@
   "packages": {
     "app.comaps.fdroid": {
       "metadata": {
-        "added": 1791691573000,
+        "added": 1794974497000,
         "categories": [
           "Navigation",
           "Default"
         ],
         "changelog": "https://codeberg.org/comaps/comaps/releases",
         "issueTracker": "https://codeberg.org/comaps/comaps/issues",
-        "lastUpdated": 1791691573000,
+        "lastUpdated": 1794974497000,
         "license": "Apache-2.0",
         "sourceCode": "https://codeberg.org/comaps/comaps",
         "translation": "https://translate.codeberg.org/projects/comaps/",
@@ -102,12 +102,12 @@
         "preferredSigner": "ca5180daacf1f26a18f98ff4bce2d62bbaaa39361c998b2267ced1bc0d2f932b"
       },
       "versions": {
-        "90b091be84c5a22f306729ae710b40b1cc1acf3918da6629d15da8027866dc46": {
-          "added": 1791691573000,
+        "17264ca1f3de0092e17e6e2a66dd9f8d2d89ea93ff66769ce27c1f3d5cdb8069": {
+          "added": 1794974497000,
           "file": {
             "name": "/CoMaps.apk",
-            "sha256": "90b091be84c5a22f306729ae710b40b1cc1acf3918da6629d15da8027866dc46",
-            "size": 70478884
+            "sha256": "17264ca1f3de0092e17e6e2a66dd9f8d2d89ea93ff66769ce27c1f3d5cdb8069",
+            "size": 72105446
           },
           "manifest": {
             "nativecode": [
@@ -115,8 +115,8 @@
               "armeabi-v7a",
               "x86_64"
             ],
-            "versionName": "2026.10.05-19-FDroid",
-            "versionCode": 26100519,
+            "versionName": "2026.11.07-16-FDroid",
+            "versionCode": 26110716,
             "usesSdk": {
               "minSdkVersion": 21,
               "targetSdkVersion": 36
@@ -676,7 +676,7 @@
     },
     "net.thunderbird.android": {
       "metadata": {
-        "added": 1791432087000,
+        "added": 1794715371000,
         "categories": [
           "Connectivity",
           "Internet",
@@ -685,7 +685,7 @@
         ],
         "changelog": "https://github.com/thunderbird/thunderbird-android/releases/",
         "issueTracker": "https://github.com/thunderbird/thunderbird-android/issues",
-        "lastUpdated": 1791432087000,
+        "lastUpdated": 1794715371000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/thunderbird/thunderbird-android",
         "translation": "https://hosted.weblate.org/projects/tb-android/",
@@ -801,12 +801,12 @@
         "preferredSigner": "b6524779b3dbbc5ac17a5ac271ddb29dcfbf723578c238e03c3c217811356dd1"
       },
       "versions": {
-        "473b33da5963d0a4261a834c845aaf8e3878309565e9f40e61f6e5def21565e5": {
-          "added": 1791432087000,
+        "c9f474e81439641deca161eddfefa5704a97ab0602b14efbd7324eb3835632bd": {
+          "added": 1794715371000,
           "file": {
             "name": "/Thunderbird.apk",
-            "sha256": "473b33da5963d0a4261a834c845aaf8e3878309565e9f40e61f6e5def21565e5",
-            "size": 10965795
+            "sha256": "c9f474e81439641deca161eddfefa5704a97ab0602b14efbd7324eb3835632bd",
+            "size": 11807657
           },
           "manifest": {
             "nativecode": [
@@ -815,8 +815,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "24.0",
-            "versionCode": 33,
+            "versionName": "25.0",
+            "versionCode": 34,
             "usesSdk": {
               "minSdkVersion": 23,
               "targetSdkVersion": 36
@@ -1239,7 +1239,7 @@
     },
     "org.openobservatory.ooniprobe": {
       "metadata": {
-        "added": 1793678478000,
+        "added": 1794456082000,
         "categories": [
           "Internet",
           "Security",
@@ -1247,7 +1247,7 @@
         ],
         "changelog": "https://github.com/ooni/probe-android/releases",
         "issueTracker": "https://github.com/ooni/probe-android/issues",
-        "lastUpdated": 1793678478000,
+        "lastUpdated": 1794456082000,
         "license": "BSD-2-Clause",
         "sourceCode": "https://github.com/ooni/probe-android",
         "translation": "https://www.transifex.com/otf/ooniprobe/",
@@ -1290,19 +1290,19 @@
         "preferredSigner": "ceb39f9f7950a5fe84dc917ad3433d146355c861f7f3294ce82d55fb8cb0c0e6"
       },
       "versions": {
-        "d20e109ad7c7d1bde83d99ce922722aed4dc6764cba2dbaea5b8918059cbb2e5": {
-          "added": 1793678478000,
+        "152cd62df12e5c18e8795037cabfbd38f75f2efba4cbf66efbed78b5710e1a73": {
+          "added": 1794456082000,
           "file": {
             "name": "/OONIProbe.apk",
-            "sha256": "d20e109ad7c7d1bde83d99ce922722aed4dc6764cba2dbaea5b8918059cbb2e5",
-            "size": 69835548
+            "sha256": "152cd62df12e5c18e8795037cabfbd38f75f2efba4cbf66efbed78b5710e1a73",
+            "size": 68709785
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "6.3.0",
-            "versionCode": 382,
+            "versionName": "6.3.1",
+            "versionCode": 392,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 37
@@ -1350,13 +1350,13 @@
     },
     "org.thoughtcrime.securesms": {
       "metadata": {
-        "added": 1793851309000,
+        "added": 1795665677000,
         "categories": [
           "Internet",
           "Default"
         ],
         "issueTracker": "https://support.signal.org/",
-        "lastUpdated": 1793851309000,
+        "lastUpdated": 1795665677000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/signalapp/Signal-Android",
         "webSite": "https://www.signal.org",
@@ -1379,12 +1379,12 @@
         "preferredSigner": "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26"
       },
       "versions": {
-        "ca516bdc9cda4a9eef95ad772c2f73311922ff791b58c90a76d68033f20bfef6": {
-          "added": 1793851309000,
+        "20468c91c2ffa3ed18d84c675d10a999c207f69faecd7ffb06e6b2c1dcf0bc49": {
+          "added": 1795665677000,
           "file": {
             "name": "/Signal.apk",
-            "sha256": "ca516bdc9cda4a9eef95ad772c2f73311922ff791b58c90a76d68033f20bfef6",
-            "size": 115258247
+            "sha256": "20468c91c2ffa3ed18d84c675d10a999c207f69faecd7ffb06e6b2c1dcf0bc49",
+            "size": 116400893
           },
           "manifest": {
             "nativecode": [
@@ -1393,8 +1393,8 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "8.34.2",
-            "versionCode": 177501,
+            "versionName": "8.37.3",
+            "versionCode": 178601,
             "usesSdk": {
               "minSdkVersion": 23,
               "targetSdkVersion": 36
@@ -1449,6 +1449,9 @@
               },
               {
                 "name": "android.permission.CHANGE_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.DETECT_SCREEN_CAPTURE"
               },
               {
                 "name": "android.permission.DISABLE_KEYGUARD"
@@ -1645,14 +1648,14 @@
     },
     "org.torproject.torbrowser": {
       "metadata": {
-        "added": 1793332889000,
+        "added": 1795579281000,
         "categories": [
           "Security",
           "Internet",
           "Default"
         ],
         "issueTracker": "https://gitlab.torproject.org/tpo/applications/tor-browser/issues",
-        "lastUpdated": 1793332889000,
+        "lastUpdated": 1795579281000,
         "license": "MPL-2.0",
         "sourceCode": "https://gitweb.torproject.org/tor-browser.git",
         "authorEmail": "playstore@torproject.org",
@@ -1682,19 +1685,19 @@
         "preferredSigner": "20061f045e737c67375c17794cfedb436a03cec6bacb7cb9f96642205ca2cec8"
       },
       "versions": {
-        "2e24d41a54161ee3791477ba021de847844f224231055b2651f93930a0a7573f": {
-          "added": 1793332889000,
+        "1838fa64a4f4e64a1efab2e242f13d1fe949d14890bb9cb0efeeac7f66e6d4aa": {
+          "added": 1795579281000,
           "file": {
             "name": "/TorBrowser.apk",
-            "sha256": "2e24d41a54161ee3791477ba021de847844f224231055b2651f93930a0a7573f",
-            "size": 115591599
+            "sha256": "1838fa64a4f4e64a1efab2e242f13d1fe949d14890bb9cb0efeeac7f66e6d4aa",
+            "size": 115571119
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "16.0 (153.6.0esr)",
-            "versionCode": 2016192618,
+            "versionName": "16.0.3 (153.8.0esr)",
+            "versionCode": 2016197962,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 36
@@ -1813,14 +1816,14 @@
     },
     "org.torproject.vpn": {
       "metadata": {
-        "added": 1788494478000,
+        "added": 1794283282000,
         "categories": [
           "VPN & Proxy",
           "Default"
         ],
         "changelog": "https://gitlab.torproject.org/tpo/applications/vpn/-/blob/HEAD/CHANGELOG.md",
         "issueTracker": "https://gitlab.torproject.org/tpo/applications/vpn/-/issues/",
-        "lastUpdated": 1788494478000,
+        "lastUpdated": 1794283282000,
         "license": "BSD-3-Clause-Clear",
         "sourceCode": "https://gitlab.torproject.org/tpo/applications/vpn/",
         "translation": "https://hosted.weblate.org/projects/tor/tor-vpn/",
@@ -1855,19 +1858,19 @@
         "preferredSigner": "c2f6ffa30e56a7c53a226248ef908612ee539df2f52bede5a55037425b83331d"
       },
       "versions": {
-        "60b67164db0d63fd0fd03e23637c43572f1213f242baa8852b39bdbebaecb54a": {
-          "added": 1788494478000,
+        "58ff699e51dde5d88d26fd459b94812acef59778e258e6aaec168afaf6075a24": {
+          "added": 1794283282000,
           "file": {
             "name": "/TorVPN.apk",
-            "sha256": "60b67164db0d63fd0fd03e23637c43572f1213f242baa8852b39bdbebaecb54a",
-            "size": 90331450
+            "sha256": "58ff699e51dde5d88d26fd459b94812acef59778e258e6aaec168afaf6075a24",
+            "size": 87789962
           },
           "manifest": {
             "nativecode": [
               "arm64-v8a"
             ],
-            "versionName": "1.9.1Beta-arm64-v8a",
-            "versionCode": 242,
+            "versionName": "1.10.0Beta",
+            "versionCode": 252,
             "usesSdk": {
               "minSdkVersion": 24,
               "targetSdkVersion": 36
@@ -1921,7 +1924,7 @@
     },
     "se.leap.riseupvpn": {
       "metadata": {
-        "added": 1784779498000,
+        "added": 1794456083000,
         "categories": [
           "Internet",
           "Security",
@@ -1929,7 +1932,7 @@
         ],
         "changelog": "https://0xacab.org/leap/bitmask_android/blob/HEAD/CHANGELOG",
         "issueTracker": "https://0xacab.org/leap/bitmask_android/issues",
-        "lastUpdated": 1784779498000,
+        "lastUpdated": 1794456083000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://0xacab.org/leap/bitmask_android",
         "translation": "https://www.transifex.com/projects/p/bitmask-android",
@@ -1976,12 +1979,12 @@
         "preferredSigner": "cd592617b27a65cd44e24fb7b8bc5d13d140fc790c37339eef4abb4518dd3ac2"
       },
       "versions": {
-        "4da30623494f91b6689d710bfda4db2f7ce1c0050d7903431612615824c03f75": {
-          "added": 1784779498000,
+        "a64b4612f99951b2930cdec8f06d076d8edcd0a295af0df9db95b0459fb8c74d": {
+          "added": 1794456083000,
           "file": {
             "name": "/RiseupVPN.apk",
-            "sha256": "4da30623494f91b6689d710bfda4db2f7ce1c0050d7903431612615824c03f75",
-            "size": 78802228
+            "sha256": "a64b4612f99951b2930cdec8f06d076d8edcd0a295af0df9db95b0459fb8c74d",
+            "size": 78896436
           },
           "manifest": {
             "nativecode": [
@@ -1990,11 +1993,11 @@
               "x86",
               "x86_64"
             ],
-            "versionName": "1.6.3",
-            "versionCode": 186000,
+            "versionName": "1.7.1",
+            "versionCode": 188000,
             "usesSdk": {
               "minSdkVersion": 24,
-              "targetSdkVersion": 35
+              "targetSdkVersion": 36
             },
             "signer": {
               "sha256": [
